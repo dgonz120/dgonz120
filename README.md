@@ -23,7 +23,7 @@ Cybersecurity graduate with an Associate of Applied Science in Cybersecurity and
 ### 🛡️ Network Security & Threat Detection
 
 - [**SNORT IDS Deployment & Custom Rules**](https://github.com/dgonz120/SNORT-IDS-Deployment-Custom-Rules/tree/main)
-  - Configured Snort IDS, created custom rules (`SID` parameters), and validated syntax (`snort -T`).
+  - Configured Snort IDS, created custom rules.
 - [**Suricata Threat Detection & Validation**](https://github.com/dgonz120/Suricata-Threat-Detection-Validation/tree/main)
   - Configured Suricata engine, tested detection rules, and analyzed log output for network threats.
 - [**Telnet vs. SSH Packet Analysis**](https://github.com/dgonz120/Telnet-vs.-SSH-Packet-Analysis/tree/main)
