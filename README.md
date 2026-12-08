@@ -15,7 +15,7 @@ Cybersecurity graduate with an Associate of Applied Science in Cybersecurity and
 
 ### 💻 IT Support & Systems Administration
 
-- [**GLPI Help Desk & Ticketing System Deployment**]()
+- [**GLPI Help Desk & Ticketing System Deployment**](https://github.com/dgonz120/GLPI-Help-Desk-Ticketing-System-Deployment)
   - Deployed GLPI using Docker Compose and MariaDB, configured users and organizational groups, managed simulated IT support tickets, documented troubleshooting procedures, created knowledge base articles, and performed database backups.
 
 ---
